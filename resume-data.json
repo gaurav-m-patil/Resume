@@ -1,0 +1,255 @@
+{
+  "profile": {
+    "name": "Gaurav Manohar Patil",
+    "firstName": "Gaurav Manohar",
+    "lastName": "Patil",
+    "title": "Senior PL/SQL Developer — Database Engineer",
+    "tagline": "Database Engineer | Oracle EBS R12 & Performance Tuning Specialist",
+    "address": "Badlapur, Mumbai, Maharashtra",
+    "shortLocation": "Mumbai, India",
+    "phone": "+91 8237680394",
+    "phoneRaw": "8237680394",
+    "email": "patilgaurav926@gmail.com",
+    "linkedin": "https://linkedin.com/in/gauravmpatil",
+    "linkedinDisplay": "linkedin.com/in/gauravmpatil",
+    "resumeFile": "resume.pdf",
+    "resumeDownloadName": "Resume_Gaurav_Patil.pdf",
+    "siteUrl": "https://gaurav-m-patil.github.io/Resume/"
+  },
+  "summary": "Results-driven Oracle PL/SQL & SQL Developer with over 5 years of enterprise experience designing, developing, and optimizing high-throughput database solutions within Oracle Database (11g/12c/19c) and Oracle EBS R12 environments. Extensive expertise in developing complex PL/SQL packages, stored procedures, functions, database triggers, views, and complex SQL queries. Specialized in end-to-end performance tuning and query optimization—analyzing execution plans (EXPLAIN PLAN), designing indexing strategies (B-Tree, Function-Based, Composite), and diagnosing system bottlenecks utilizing AWR, ADDM, ASH, and TKPROF. Proven track record managing 30GB+ of daily financial data, conducting database debugging and root cause analysis, automating mission-critical batch workflows via Control-M, and establishing continuous integration pipelines via GitLab and Jenkins.",
+  "highlights": [
+    {
+      "value": "5+ Yrs",
+      "label": "Oracle PL/SQL & SQL",
+      "detail": "Enterprise EBS R12 & 11g/12c/19c"
+    },
+    {
+      "value": "30GB+",
+      "label": "Daily Data Volume",
+      "detail": "High-throughput financial ETL"
+    },
+    {
+      "value": "50%",
+      "label": "Faster Query Execution",
+      "detail": "TKPROF, SQL Trace & Indexing"
+    },
+    {
+      "value": "30%",
+      "label": "Downtime Reduction",
+      "detail": "AWR, ADDM & Production RCA"
+    },
+    {
+      "value": "40%",
+      "label": "Less Manual Effort",
+      "detail": "Control-M Batch Automation"
+    }
+  ],
+  "experience": [
+    {
+      "role": "IT Analyst",
+      "company": "Tata Consultancy Services (TCS), Mumbai, Maharashtra",
+      "period": "August 2024 - Present",
+      "bullets": [
+        "Designed and deployed enterprise database solutions utilizing Oracle SQL, PL/SQL packages, procedures, functions, and views for Tier-1 clients, improving system integration and increasing operational efficiency by 20%.",
+        "Evaluated complex business requirements and authored detailed technical specifications, relational data models, and database architecture to align with corporate objectives.",
+        "Managed enterprise data migration, data validation, and database integration across modernized platforms, ensuring strict data integrity and reducing ongoing maintenance costs.",
+        "Executed comprehensive database debugging, troubleshooting, and root cause analysis (RCA) on critical production bottlenecks utilizing AWR and ADDM reports, reducing overall system downtime by 30% through targeted performance tuning.",
+        "Mentored junior database developers, establishing code review standards, query optimization guidelines, and promoting industry best practices in PL/SQL development."
+      ]
+    },
+    {
+      "role": "System Engineer",
+      "company": "Tata Consultancy Services (TCS), Mumbai, Maharashtra",
+      "period": "April 2023 - July 2024",
+      "bullets": [
+        "Directed the database architecture for a Tier-1 global financial services client’s Revenue Generation project, managing the daily computation, high-throughput transactions, and movement of 30GB of enterprise data.",
+        "Engineered data-driven financial processing modules using robust PL/SQL packages, triggers, cursors, collections, and complex SQL queries, contributing to a measurable 15% increase in recognizable revenue channels.",
+        "Performed comprehensive query optimization, execution plan analysis, and index tuning (B-Tree, Bitmap, Composite) using TKPROF and SQL Trace, reducing average query execution times by up to 50% and increasing system efficiency by 30%.",
+        "Automated critical ETL workflows and batch processing using Control-M scheduling, reducing manual operational effort by 40%.",
+        "Evaluated and enforced code quality standards, database security, and exception handling protocols through rigorous peer code reviews and version control management.",
+        "Recognized as Star of the Quarter (2023) for technical excellence and reliable project delivery."
+      ]
+    },
+    {
+      "role": "Assistant System Engineer",
+      "company": "Tata Consultancy Services (TCS), Mumbai, Maharashtra",
+      "period": "April 2022 - March 2023",
+      "bullets": [
+        "Authored, tested, and maintained complex PL/SQL procedures, triggers, packages, and functions with robust exception handling to support high-throughput financial transactions processing gigabytes of daily data.",
+        "Constructed complex SQL queries incorporating multi-table joins, subqueries, and analytical functions to support data validation and business reporting.",
+        "Programmed and configured Control-M job schedules to ensure reliable execution of daily database maintenance tasks, batch processing, and ETL workflows.",
+        "Reduced manual database administrative tasks by 40% through the implementation of targeted automation scripts and PL/SQL utilities.",
+        "Recognized as Star of the Month (2022) for consistent delivery of high-quality database solutions."
+      ]
+    },
+    {
+      "role": "Assistant System Engineer Trainee",
+      "company": "Tata Consultancy Services (TCS), Mumbai, Maharashtra",
+      "period": "April 2021 - March 2022",
+      "pageBreakBefore": true,
+      "bullets": [
+        "Assisted in full-lifecycle PL/SQL development, including logical database design, schema modeling, table creation, constraints, and query formulation.",
+        "Developed and modified SQL queries, views, stored procedures, and triggers for core enterprise modules.",
+        "Provided technical support and troubleshooting for enterprise Oracle Database environments and resolved Tier-1 data processing incidents."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Oracle EBS R12 Revenue Generation Platform",
+      "subtitle": "Enterprise Financial Services",
+      "tech": "Oracle EBS R12, Oracle SQL, PL/SQL Packages, Control-M, EXPLAIN PLAN, TKPROF",
+      "bullets": [
+        "Designed the relational database schema, tables, and end-to-end PL/SQL logic (packages, stored procedures, functions, database triggers) for a major revenue enhancement initiative within an Oracle EBS R12 environment.",
+        "Managed the ETL architecture, data validation routines, and successful daily processing of 30GB of enterprise volume data, ensuring high availability and transactional data integrity.",
+        "Optimised high-impact financial queries via index management (B-Tree, Function-Based), execution plan analysis (EXPLAIN PLAN), SQL Hints, and TKPROF, improving batch processing efficiency by 30%.",
+        "Implemented robust job scheduling architectures utilizing Control-M to guarantee reliable overnight batch processing, error alerts, and reporting."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "database-core",
+      "category": "Database & Core Technologies",
+      "pdfText": "Oracle Database (11g/12c/19c), Oracle SQL, PL/SQL Development, Oracle EBS R12.",
+      "tags": [
+        "Oracle Database (11g/12c/19c)",
+        "Oracle SQL",
+        "PL/SQL Development",
+        "Oracle EBS R12"
+      ]
+    },
+    {
+      "id": "plsql-dev",
+      "category": "PL/SQL Architecture & Development",
+      "pdfText": "Stored Procedures, Functions, Packages (Specification & Body), Database Triggers (Row-level, Statement-level, Instead-of), Cursors (Explicit, Implicit, REF CURSOR, Parameterized), Bulk Processing (BULK COLLECT, FORALL, SAVE EXCEPTIONS), Collections & Records (Nested Tables, VARRAYs, Associative Arrays), Exception Handling, Autonomous Transactions (PRAGMA AUTONOMOUS_TRANSACTION), Dynamic SQL (EXECUTE IMMEDIATE, DBMS_SQL).",
+      "tags": [
+        "Packages (Spec & Body)",
+        "Stored Procedures",
+        "Functions",
+        "Database Triggers",
+        "Cursors & REF CURSOR",
+        "BULK COLLECT & FORALL",
+        "SAVE EXCEPTIONS",
+        "Collections & Records",
+        "Exception Handling",
+        "PRAGMA AUTONOMOUS_TRANSACTION",
+        "Dynamic SQL (EXECUTE IMMEDIATE)"
+      ]
+    },
+    {
+      "id": "sql-query",
+      "category": "SQL & Query Engineering",
+      "pdfText": "Complex SQL Queries, Multi-table JOINs (Inner, Outer, Self, Cross), Subqueries & Correlated Subqueries, Analytical & Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG, SUM/AVG OVER), Views, Materialized Views (Fast Refresh, Complete Refresh), Common Table Expressions (WITH clause / CTE), Set Operators (UNION ALL, MINUS, INTERSECT), Constraints.",
+      "tags": [
+        "Complex SQL Queries",
+        "Multi-table JOINs",
+        "Subqueries & Correlated",
+        "Window Functions (RANK, LEAD, LAG)",
+        "Views & Materialized Views",
+        "CTEs (WITH Clause)",
+        "Set Operators",
+        "Constraints"
+      ]
+    },
+    {
+      "id": "performance-tuning",
+      "category": "Performance Tuning & Query Optimization",
+      "pdfText": "Execution Plans (EXPLAIN PLAN, DBMS_XPLAN), Indexing Strategies (B-Tree, Bitmap, Composite, Function-Based, Index Fast Full Scan), Optimizer Hints, TKPROF, SQL Trace, AWR (Automatic Workload Repository), ADDM, ASH (Active Session History), PL/SQL Profiler (DBMS_PROFILER), Table Partitioning (Range, List, Hash), Query Cost Optimization.",
+      "tags": [
+        "Execution Plans (EXPLAIN PLAN)",
+        "DBMS_XPLAN",
+        "Indexing (B-Tree, Bitmap, Composite)",
+        "Function-Based Indexes",
+        "Optimizer Hints",
+        "TKPROF & SQL Trace",
+        "AWR & ADDM",
+        "ASH",
+        "DBMS_PROFILER",
+        "Table Partitioning"
+      ]
+    },
+    {
+      "id": "debugging",
+      "category": "Database Debugging & Troubleshooting",
+      "pdfText": "Production Incident Support, Root Cause Analysis (RCA), Runtime Error Diagnostics, Performance Bottleneck Identification, Locking & Deadlock Resolution, Data Integrity & Reconciliation.",
+      "tags": [
+        "Production Incident Support",
+        "Root Cause Analysis (RCA)",
+        "Runtime Error Diagnostics",
+        "Bottleneck Identification",
+        "Locking & Deadlock Resolution",
+        "Data Reconciliation"
+      ]
+    },
+    {
+      "id": "etl",
+      "category": "Data Integration & ETL",
+      "pdfText": "ETL Processing, Data Migration, Data Validation, Data Cleaning, SQL*Loader, Oracle Data Pump (expdp/impdp), External Tables, High-Volume Data Processing (30GB+/day).",
+      "tags": [
+        "ETL Processing",
+        "Data Migration",
+        "Data Validation & Cleaning",
+        "SQL*Loader",
+        "Data Pump (expdp/impdp)",
+        "External Tables",
+        "30GB+/day Processing"
+      ]
+    },
+    {
+      "id": "tools",
+      "category": "Tools & Automation",
+      "pdfText": "Control-M Batch Automation & Scheduling, Oracle SQL Developer, TOAD for Oracle, PL/SQL Developer, SQL*Plus, Git/GitLab, Jenkins (CI/CD).",
+      "tags": [
+        "Control-M Batch Automation",
+        "Oracle SQL Developer",
+        "TOAD for Oracle",
+        "PL/SQL Developer",
+        "SQL*Plus",
+        "Git / GitLab",
+        "Jenkins CI/CD"
+      ]
+    },
+    {
+      "id": "soft-skills",
+      "category": "Soft Skills & Methodologies",
+      "pdfText": "Logical Requirements Analysis, Technical Mentorship, Peer Code Reviews, Cross-functional Collaboration, Agile/Scrum.",
+      "tags": [
+        "Logical Requirements Analysis",
+        "Technical Mentorship",
+        "Peer Code Reviews",
+        "Cross-functional Collaboration",
+        "Agile / Scrum"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering in Computer Engineering",
+      "institution": "University of Mumbai, Mumbai, Maharashtra",
+      "shortInstitution": "University of Mumbai",
+      "period": "August 2017 - November 2020",
+      "shortPeriod": "Graduated November 2020",
+      "score": "Cumulative GPA: 6.6/10"
+    },
+    {
+      "degree": "Diploma in Computer Engineering",
+      "institution": "Maharashtra State Board of Technical Education, Maharashtra",
+      "shortInstitution": "MSBTE, Maharashtra",
+      "period": "August 2014 - June 2017",
+      "shortPeriod": "Graduated June 2017",
+      "score": "Diploma GPA: 77.75%",
+      "webScoreNote": " (First Rank Merit)"
+    },
+    {
+      "degree": "High School",
+      "institution": "St. Anthony’s Convent Higher Secondary School, Badlapur",
+      "shortInstitution": "St. Anthony’s Convent Higher Secondary School, Badlapur",
+      "period": "",
+      "shortPeriod": "",
+      "score": "10th Grade: 61.40%",
+      "pdfOnly": true
+    }
+  ],
+  "languages": ["English", "Hindi", "Marathi"]
+}

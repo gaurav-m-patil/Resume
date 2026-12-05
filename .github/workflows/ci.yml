@@ -1,0 +1,22 @@
+name: Portfolio & Resume CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild index.html and resume.html from resume-data.json
+        run: node scripts/build.mjs
+      - name: Verify generated files are committed and up to date
+        run: git diff --exit-code index.html resume.html
+      - name: Run security, data-sync, and E2E verification suite
+        run: node tests/verify.mjs

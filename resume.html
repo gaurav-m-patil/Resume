@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gaurav Manohar Patil - Resume</title>
+<style>
+  @page {
+    size: A4;
+    margin: 12mm 16mm 12mm 16mm;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Latin Modern Roman", "Computer Modern Roman", "Times New Roman", Times, serif;
+    color: #111;
+    line-height: 1.32;
+    font-size: 9.8pt;
+    background: #fff;
+  }
+  .header { text-align: center; margin-bottom: 8px; }
+  .header h1 { font-size: 19pt; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 2px; color: #000; }
+  .header .subtitle { font-size: 10.5pt; font-style: italic; color: #333; margin-bottom: 4px; }
+  .section { margin-bottom: 8px; }
+  .section-title {
+    font-size: 10.5pt;
+    font-weight: 700;
+    text-transform: capitalize;
+    border-bottom: 1px solid #111;
+    padding-bottom: 1.5px;
+    margin-bottom: 4px;
+    letter-spacing: 0.2px;
+    color: #000;
+  }
+  .contact-grid { display: table; width: 100%; font-size: 9.2pt; line-height: 1.32; margin-bottom: 2px; }
+  .contact-row { display: table-row; }
+  .contact-label { display: table-cell; font-weight: 700; width: 85px; padding-bottom: 1px; }
+  .contact-value { display: table-cell; padding-bottom: 1px; }
+  .contact-value a { color: #111; text-decoration: none; }
+  .summary-text { font-size: 9.2pt; text-align: justify; line-height: 1.32; }
+  .role-entry { margin-bottom: 5px; }
+  .role-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 9.6pt; }
+  .role-company { font-style: italic; font-size: 9.2pt; color: #222; margin-bottom: 2px; }
+  ul.bullets { list-style: none; padding-left: 14px; }
+  ul.bullets li { position: relative; font-size: 9pt; line-height: 1.32; margin-bottom: 2px; text-align: justify; }
+  ul.bullets li::before { content: "–"; position: absolute; left: -14px; font-weight: 600; }
+  .skills-list { font-size: 9pt; line-height: 1.32; }
+  .skills-item { margin-bottom: 3px; text-align: justify; }
+  .skills-category { font-weight: 700; }
+  .edu-entry { margin-bottom: 4px; }
+  .edu-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 9.2pt; }
+  .edu-sub { font-style: italic; font-size: 8.8pt; }
+  .edu-score { font-size: 8.8pt; margin-bottom: 1px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Gaurav Manohar Patil</h1>
+  <div class="subtitle">Senior PL/SQL Developer — Database Engineer</div>
+</div>
+
+<div class="section">
+  <div class="section-title">Contact Information</div>
+  <div class="contact-grid">
+    <div class="contact-row"><div class="contact-label">Address:</div><div class="contact-value">Badlapur, Mumbai, Maharashtra</div></div>
+    <div class="contact-row"><div class="contact-label">Phone:</div><div class="contact-value">8237680394</div></div>
+    <div class="contact-row"><div class="contact-label">Email:</div><div class="contact-value"><a href="mailto:patilgaurav926@gmail.com">patilgaurav926@gmail.com</a></div></div>
+    <div class="contact-row"><div class="contact-label">LinkedIn:</div><div class="contact-value"><a href="https://linkedin.com/in/gauravmpatil">linkedin.com/in/gauravmpatil</a></div></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Professional Summary</div>
+  <p class="summary-text">Results-driven Oracle PL/SQL &amp; SQL Developer with over 5 years of enterprise experience designing, developing, and optimizing high-throughput database solutions within Oracle Database (11g/12c/19c) and Oracle EBS R12 environments. Extensive expertise in developing complex PL/SQL packages, stored procedures, functions, database triggers, views, and complex SQL queries. Specialized in end-to-end performance tuning and query optimization—analyzing execution plans (EXPLAIN PLAN), designing indexing strategies (B-Tree, Function-Based, Composite), and diagnosing system bottlenecks utilizing AWR, ADDM, ASH, and TKPROF. Proven track record managing 30GB+ of daily financial data, conducting database debugging and root cause analysis, automating mission-critical batch workflows via Control-M, and establishing continuous integration pipelines via GitLab and Jenkins.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">Professional Experience</div>
+  <div class="role-entry">
+    <div class="role-header">
+      <span>IT Analyst</span>
+      <span>August 2024 - Present</span>
+    </div>
+    <div class="role-company">Tata Consultancy Services (TCS), Mumbai, Maharashtra</div>
+    <ul class="bullets">
+      <li>Designed and deployed enterprise database solutions utilizing Oracle SQL, PL/SQL packages, procedures, functions, and views for Tier-1 clients, improving system integration and increasing operational efficiency by 20%.</li>
+      <li>Evaluated complex business requirements and authored detailed technical specifications, relational data models, and database architecture to align with corporate objectives.</li>
+      <li>Managed enterprise data migration, data validation, and database integration across modernized platforms, ensuring strict data integrity and reducing ongoing maintenance costs.</li>
+      <li>Executed comprehensive database debugging, troubleshooting, and root cause analysis (RCA) on critical production bottlenecks utilizing AWR and ADDM reports, reducing overall system downtime by 30% through targeted performance tuning.</li>
+      <li>Mentored junior database developers, establishing code review standards, query optimization guidelines, and promoting industry best practices in PL/SQL development.</li>
+    </ul>
+  </div>
+
+  <div class="role-entry">
+    <div class="role-header">
+      <span>System Engineer</span>
+      <span>April 2023 - July 2024</span>
+    </div>
+    <div class="role-company">Tata Consultancy Services (TCS), Mumbai, Maharashtra</div>
+    <ul class="bullets">
+      <li>Directed the database architecture for a Tier-1 global financial services client’s Revenue Generation project, managing the daily computation, high-throughput transactions, and movement of 30GB of enterprise data.</li>
+      <li>Engineered data-driven financial processing modules using robust PL/SQL packages, triggers, cursors, collections, and complex SQL queries, contributing to a measurable 15% increase in recognizable revenue channels.</li>
+      <li>Performed comprehensive query optimization, execution plan analysis, and index tuning (B-Tree, Bitmap, Composite) using TKPROF and SQL Trace, reducing average query execution times by up to 50% and increasing system efficiency by 30%.</li>
+      <li>Automated critical ETL workflows and batch processing using Control-M scheduling, reducing manual operational effort by 40%.</li>
+      <li>Evaluated and enforced code quality standards, database security, and exception handling protocols through rigorous peer code reviews and version control management.</li>
+      <li>Recognized as <strong>Star of the Quarter (2023)</strong> for technical excellence and reliable project delivery.</li>
+    </ul>
+  </div>
+
+  <div class="role-entry">
+    <div class="role-header">
+      <span>Assistant System Engineer</span>
+      <span>April 2022 - March 2023</span>
+    </div>
+    <div class="role-company">Tata Consultancy Services (TCS), Mumbai, Maharashtra</div>
+    <ul class="bullets">
+      <li>Authored, tested, and maintained complex PL/SQL procedures, triggers, packages, and functions with robust exception handling to support high-throughput financial transactions processing gigabytes of daily data.</li>
+      <li>Constructed complex SQL queries incorporating multi-table joins, subqueries, and analytical functions to support data validation and business reporting.</li>
+      <li>Programmed and configured Control-M job schedules to ensure reliable execution of daily database maintenance tasks, batch processing, and ETL workflows.</li>
+      <li>Reduced manual database administrative tasks by 40% through the implementation of targeted automation scripts and PL/SQL utilities.</li>
+      <li>Recognized as <strong>Star of the Month (2022)</strong> for consistent delivery of high-quality database solutions.</li>
+    </ul>
+  </div>
+
+  <div class="role-entry" style="page-break-before: always; break-before: page; margin-top: 2px;">
+    <div class="role-header">
+      <span>Assistant System Engineer Trainee</span>
+      <span>April 2021 - March 2022</span>
+    </div>
+    <div class="role-company">Tata Consultancy Services (TCS), Mumbai, Maharashtra</div>
+    <ul class="bullets">
+      <li>Assisted in full-lifecycle PL/SQL development, including logical database design, schema modeling, table creation, constraints, and query formulation.</li>
+      <li>Developed and modified SQL queries, views, stored procedures, and triggers for core enterprise modules.</li>
+      <li>Provided technical support and troubleshooting for enterprise Oracle Database environments and resolved Tier-1 data processing incidents.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Projects</div>
+  <div class="role-entry">
+    <div class="role-header">
+      <span>Oracle EBS R12 Revenue Generation Platform</span>
+      <span>Enterprise Financial Services</span>
+    </div>
+    <ul class="bullets" style="margin-top: 3px;">
+      <li>Designed the relational database schema, tables, and end-to-end PL/SQL logic (packages, stored procedures, functions, database triggers) for a major revenue enhancement initiative within an Oracle EBS R12 environment.</li>
+      <li>Managed the ETL architecture, data validation routines, and successful daily processing of 30GB of enterprise volume data, ensuring high availability and transactional data integrity.</li>
+      <li>Optimised high-impact financial queries via index management (B-Tree, Function-Based), execution plan analysis (EXPLAIN PLAN), SQL Hints, and TKPROF, improving batch processing efficiency by 30%.</li>
+      <li>Implemented robust job scheduling architectures utilizing Control-M to guarantee reliable overnight batch processing, error alerts, and reporting.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Technical Skills</div>
+  <div class="skills-list">
+    <div class="skills-item">
+      <span class="skills-category">– Database &amp; Core Technologies:</span> Oracle Database (11g/12c/19c), Oracle SQL, PL/SQL Development, Oracle EBS R12.
+    </div>
+    <div class="skills-item">
+      <span class="skills-category">– PL/SQL Architecture &amp; Development:</span> Stored Procedures, Functions, Packages (Specification &amp; Body), Database Triggers (Row-level, Statement-level, Instead-of), Cursors (Explicit, Implicit, REF CURSOR, Parameterized), Bulk Processing (BULK COLLECT, FORALL, SAVE EXCEPTIONS), Collections &amp; Records (Nested Tables, VARRAYs, Associative Arrays), Exception Handling, Autonomous Transactions (PRAGMA AUTONOMOUS_TRANSACTION), Dynamic SQL (EXECUTE IMMEDIATE, DBMS_SQL).
+    </div>
+    <div class="skills-item">
+      <span class="skills-category">– SQL &amp; Query Engineering:</span> Complex SQL Queries, Multi-table JOINs (Inner, Outer, Self, Cross), Subqueries &amp; Correlated Subqueries, Analytical &amp; Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG, SUM/AVG OVER), Views, Materialized Views (Fast Refresh, Complete Refresh), Common Table Expressions (WITH clause / CTE), Set Operators (UNION ALL, MINUS, INTERSECT), Constraints.
+    </div>
+    <div class="skills-item">
+      <span class="skills-category">– Performance Tuning &amp; Query Optimization:</span> Execution Plans (EXPLAIN PLAN, DBMS_XPLAN), Indexing Strategies (B-Tree, Bitmap, Composite, Function-Based, Index Fast Full Scan), Optimizer Hints, TKPROF, SQL Trace, AWR (Automatic Workload Repository), ADDM, ASH (Active Session History), PL/SQL Profiler (DBMS_PROFILER), Table Partitioning (Range, List, Hash), Query Cost Optimization.
+    </div>
+    <div class="skills-item">
+      <span class="skills-category">– Database Debugging &amp; Troubleshooting:</span> Production Incident Support, Root Cause Analysis (RCA), Runtime Error Diagnostics, Performance Bottleneck Identification, Locking &amp; Deadlock Resolution, Data Integrity &amp; Reconciliation.
+    </div>
+    <div class="skills-item">
+      <span class="skills-category">– Data Integration &amp; ETL:</span> ETL Processing, Data Migration, Data Validation, Data Cleaning, SQL*Loader, Oracle Data Pump (expdp/impdp), External Tables, High-Volume Data Processing (30GB+/day).
+    </div>
+    <div class="skills-item">
+      <span class="skills-category">– Tools &amp; Automation:</span> Control-M Batch Automation &amp; Scheduling, Oracle SQL Developer, TOAD for Oracle, PL/SQL Developer, SQL*Plus, Git/GitLab, Jenkins (CI/CD).
+    </div>
+    <div class="skills-item">
+      <span class="skills-category">– Soft Skills &amp; Methodologies:</span> Logical Requirements Analysis, Technical Mentorship, Peer Code Reviews, Cross-functional Collaboration, Agile/Scrum.
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Education</div>
+  <div class="edu-entry">
+    <div class="edu-header">
+      <span>Bachelor of Engineering in Computer Engineering</span>
+      <span>August 2017 - November 2020</span>
+    </div>
+    <div class="edu-sub">University of Mumbai, Mumbai, Maharashtra</div>
+    <div class="edu-score">Cumulative GPA: 6.6/10</div>
+  </div>
+  <div class="edu-entry">
+    <div class="edu-header">
+      <span>Diploma in Computer Engineering</span>
+      <span>August 2014 - June 2017</span>
+    </div>
+    <div class="edu-sub">Maharashtra State Board of Technical Education, Maharashtra</div>
+    <div class="edu-score">Diploma GPA: 77.75%</div>
+  </div>
+  <div class="edu-entry">
+    <div class="edu-header">
+      <span>High School</span>
+      <span></span>
+    </div>
+    <div class="edu-sub">St. Anthony’s Convent Higher Secondary School, Badlapur</div>
+    <div class="edu-score">10th Grade: 61.40%</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Languages</div>
+  <p style="font-size: 9.5pt;">English, Hindi, Marathi</p>
+</div>
+
+</body>
+</html>

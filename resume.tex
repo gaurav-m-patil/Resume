@@ -1,0 +1,137 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.55in]{geometry}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{parskip}
+
+% Hyperref setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black
+}
+
+% Section formatting
+\titleformat{\section}
+  {\large\bfseries\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+% Bullet list styling
+\setlist[itemize]{leftmargin=1.2em, itemsep=1.5pt, topsep=1.5pt, parsep=0pt}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\huge\textbf{Gaurav Manohar Patil}}\\[3pt]
+    \textit{\large Senior PL/SQL Developer — Database Engineer}
+\end{center}
+
+\vspace{-4pt}
+\section*{Contact Information}
+\begin{tabular}{@{}ll}
+\textbf{Address:}  & Badlapur, Mumbai, Maharashtra \\
+\textbf{Phone:}    & 8237680394 \\
+\textbf{Email:}    & \href{mailto:patilgaurav926@gmail.com}{patilgaurav926@gmail.com} \\
+\textbf{LinkedIn:} & \href{https://linkedin.com/in/gauravmpatil}{linkedin.com/in/gauravmpatil} \\
+\end{tabular}
+
+\section*{Professional Summary}
+Results-driven Oracle PL/SQL \& SQL Developer with over 5 years of enterprise experience designing, developing, and optimizing high-throughput database solutions within Oracle Database (11g/12c/19c) and Oracle EBS R12 environments. Extensive expertise in developing complex PL/SQL packages, stored procedures, functions, database triggers, views, and complex SQL queries. Specialized in end-to-end performance tuning and query optimization—analyzing execution plans (EXPLAIN PLAN), designing indexing strategies (B-Tree, Function-Based, Composite), and diagnosing system bottlenecks utilizing AWR, ADDM, ASH, and TKPROF. Proven track record managing 30GB+ of daily financial data, conducting database debugging and root cause analysis, automating mission-critical batch workflows via Control-M, and establishing continuous integration pipelines via GitLab and Jenkins.
+
+\section*{Professional Experience}
+
+\noindent
+\textbf{IT Analyst} \hfill \textbf{August 2024 -- Present}\\
+\textit{Tata Consultancy Services (TCS), Mumbai, Maharashtra}
+\begin{itemize}
+    \item Designed and deployed enterprise database solutions utilizing Oracle SQL, PL/SQL packages, procedures, functions, and views for Tier-1 clients, improving system integration and increasing operational efficiency by 20\%.
+    \item Evaluated complex business requirements and authored detailed technical specifications, relational data models, and database architecture to align with corporate objectives.
+    \item Managed enterprise data migration, data validation, and database integration across modernized platforms, ensuring strict data integrity and reducing ongoing maintenance costs.
+    \item Executed comprehensive database debugging, troubleshooting, and root cause analysis (RCA) on critical production bottlenecks utilizing AWR and ADDM reports, reducing overall system downtime by 30\% through targeted performance tuning.
+    \item Mentored junior database developers, establishing code review standards, query optimization guidelines, and promoting industry best practices in PL/SQL development.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\textbf{System Engineer} \hfill \textbf{April 2023 -- July 2024}\\
+\textit{Tata Consultancy Services (TCS), Mumbai, Maharashtra}
+\begin{itemize}
+    \item Directed the database architecture for a Tier-1 global financial services client's Revenue Generation project, managing the daily computation, high-throughput transactions, and movement of 30GB of enterprise data.
+    \item Engineered data-driven financial processing modules using robust PL/SQL packages, triggers, cursors, collections, and complex SQL queries, contributing to a measurable 15\% increase in recognizable revenue channels.
+    \item Performed comprehensive query optimization, execution plan analysis, and index tuning (B-Tree, Bitmap, Composite) using TKPROF and SQL Trace, reducing average query execution times by up to 50\% and increasing system efficiency by 30\%.
+    \item Automated critical ETL workflows and batch processing using Control-M scheduling, reducing manual operational effort by 40\%.
+    \item Evaluated and enforced code quality standards, database security, and exception handling protocols through rigorous peer code reviews and version control management.
+    \item Recognized as \textbf{Star of the Quarter (2023)} for technical excellence and reliable project delivery.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\textbf{Assistant System Engineer} \hfill \textbf{April 2022 -- March 2023}\\
+\textit{Tata Consultancy Services (TCS), Mumbai, Maharashtra}
+\begin{itemize}
+    \item Authored, tested, and maintained complex PL/SQL procedures, triggers, packages, and functions with robust exception handling to support high-throughput financial transactions processing gigabytes of daily data.
+    \item Constructed complex SQL queries incorporating multi-table joins, subqueries, and analytical functions to support data validation and business reporting.
+    \item Programmed and configured Control-M job schedules to ensure reliable execution of daily database maintenance tasks, batch processing, and ETL workflows.
+    \item Reduced manual database administrative tasks by 40\% through the implementation of targeted automation scripts and PL/SQL utilities.
+    \item Recognized as \textbf{Star of the Month (2022)} for consistent delivery of high-quality database solutions.
+\end{itemize}
+
+\newpage
+
+\noindent
+\textbf{Assistant System Engineer Trainee} \hfill \textbf{April 2021 -- March 2022}\\
+\textit{Tata Consultancy Services (TCS), Mumbai, Maharashtra}
+\begin{itemize}
+    \item Assisted in full-lifecycle PL/SQL development, including logical database design, schema modeling, table creation, constraints, and query formulation.
+    \item Developed and modified SQL queries, views, stored procedures, and triggers for core enterprise modules.
+    \item Provided technical support and troubleshooting for enterprise Oracle Database environments and resolved Tier-1 data processing incidents.
+\end{itemize}
+
+\section*{Projects}
+\noindent
+\textbf{Oracle EBS R12 Revenue Generation Platform} \hfill \textit{Enterprise Financial Services}
+\begin{itemize}
+    \item Designed the relational database schema, tables, and end-to-end PL/SQL logic (packages, stored procedures, functions, database triggers) for a major revenue enhancement initiative within an Oracle EBS R12 environment.
+    \item Managed the ETL architecture, data validation routines, and successful daily processing of 30GB of enterprise volume data, ensuring high availability and transactional data integrity.
+    \item Optimised high-impact financial queries via index management (B-Tree, Function-Based), execution plan analysis (EXPLAIN PLAN), SQL Hints, and TKPROF, improving batch processing efficiency by 30\%.
+    \item Implemented robust job scheduling architectures utilizing Control-M to guarantee reliable overnight batch processing, error alerts, and reporting.
+\end{itemize}
+
+\section*{Technical Skills}
+\begin{itemize}
+    \item \textbf{Database \& Core Technologies:} Oracle Database (11g/12c/19c), Oracle SQL, PL/SQL Development, Oracle EBS R12.
+    \item \textbf{PL/SQL Architecture \& Development:} Stored Procedures, Functions, Packages (Specification \& Body), Database Triggers (Row-level, Statement-level, Instead-of), Cursors (Explicit, Implicit, REF CURSOR, Parameterized), Bulk Processing (BULK COLLECT, FORALL, SAVE EXCEPTIONS), Collections \& Records (Nested Tables, VARRAYs, Associative Arrays), Exception Handling, Autonomous Transactions (PRAGMA AUTONOMOUS\_TRANSACTION), Dynamic SQL (EXECUTE IMMEDIATE, DBMS\_SQL).
+    \item \textbf{SQL \& Query Engineering:} Complex SQL Queries, Multi-table JOINs (Inner, Outer, Self, Cross), Subqueries \& Correlated Subqueries, Analytical \& Window Functions (ROW\_NUMBER, RANK, DENSE\_RANK, LEAD, LAG, SUM/AVG OVER), Views, Materialized Views (Fast Refresh, Complete Refresh), Common Table Expressions (WITH clause / CTE), Set Operators (UNION ALL, MINUS, INTERSECT), Constraints.
+    \item \textbf{Performance Tuning \& Query Optimization:} Execution Plans (EXPLAIN PLAN, DBMS\_XPLAN), Indexing Strategies (B-Tree, Bitmap, Composite, Function-Based, Index Fast Full Scan), Optimizer Hints, TKPROF, SQL Trace, AWR (Automatic Workload Repository), ADDM, ASH (Active Session History), PL/SQL Profiler (DBMS\_PROFILER), Table Partitioning (Range, List, Hash), Query Cost Optimization.
+    \item \textbf{Database Debugging \& Troubleshooting:} Production Incident Support, Root Cause Analysis (RCA), Runtime Error Diagnostics, Performance Bottleneck Identification, Locking \& Deadlock Resolution, Data Integrity \& Reconciliation.
+    \item \textbf{Data Integration \& ETL:} ETL Processing, Data Migration, Data Validation, Data Cleaning, SQL*Loader, Oracle Data Pump (expdp/impdp), External Tables, High-Volume Data Processing (30GB+/day).
+    \item \textbf{Tools \& Automation:} Control-M Batch Automation \& Scheduling, Oracle SQL Developer, TOAD for Oracle, PL/SQL Developer, SQL*Plus, Git/GitLab, Jenkins (CI/CD).
+    \item \textbf{Soft Skills \& Methodologies:} Logical Requirements Analysis, Technical Mentorship, Peer Code Reviews, Cross-functional Collaboration, Agile/Scrum.
+\end{itemize}
+
+\section*{Education}
+\noindent
+\textbf{Bachelor of Engineering in Computer Engineering} \hfill \textbf{August 2017 -- November 2020}\\
+\textit{University of Mumbai, Mumbai, Maharashtra}\\
+Cumulative GPA: 6.6/10
+
+\vspace{3pt}
+\noindent
+\textbf{Diploma in Computer Engineering} \hfill \textbf{August 2014 -- June 2017}\\
+\textit{Maharashtra State Board of Technical Education, Maharashtra}\\
+Diploma GPA: 77.75\%
+
+\vspace{3pt}
+\noindent
+\textbf{High School}\\
+\textit{St. Anthony's Convent Higher Secondary School, Badlapur}\\
+10th Grade: 61.40\%
+
+\section*{Languages}
+English, Hindi, Marathi
+
+\end{document}
